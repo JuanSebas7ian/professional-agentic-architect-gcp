@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets & Env
+.env
+.env.*
+!.env.example
+*.json.key
+credentials*.json
+
+# Local state & OS
+.DS_Store
+progress.json
+.adk/
+*.db
+*.sqlite
